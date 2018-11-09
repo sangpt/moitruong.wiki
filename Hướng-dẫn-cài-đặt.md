@@ -40,7 +40,7 @@ Nếu không muốn server bị tắt khi logout thì thêm option -d
 
 ## 4. Config mail (optional)
 - Copy đoạn code dưới đây rồi tùy biến để config gửi mail bằng smtp
-```
+```ruby
 config.action_mailer.default_options = {from: 'no-reply@example.com'}
 config.action_mailer.default_url_options = { host: 'http://airsense.vn' }
 config.action_mailer.delivery_method = :smtp

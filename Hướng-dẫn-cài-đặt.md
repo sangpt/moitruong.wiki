@@ -3,7 +3,7 @@
 - [ Cài đặt môi trường](https://gorails.com/setup/ubuntu/16.04) (Rails, nodejs,...)
 
 ## 1. Clone code
-```
+```bash
 git clone https://github.com/sangpt/moitruong
 ```
 
